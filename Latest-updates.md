@@ -4,7 +4,7 @@
 
 📅 1st August 2020 - 🎁 Branch: `labs/edit-collections`
 
-You can now carry out very basic updates to data by visiting **/admin/collections** and clicking on the edit link next to a row.
+You can now carry out very basic updates to collection rows by visiting **/admin/collections** and clicking on the edit link next to a row.
 
 ---
 
